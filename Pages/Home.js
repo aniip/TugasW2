@@ -24,7 +24,6 @@ const initialHistory = [
     {id: "19", course: "Game Development", date: "2026-03-19", status: "Present"},
     {id: "20", course: "Mobile Security", date: "2026-03-20", status: "Present"},
     {id: "21", course: "DevOps", date: "2026-03-21", status: "Absent"},
-    {id: "22", course: "Blockchain", date: "2026-03-22", status: "Present"},
 ];
 
 const Home = () => {
